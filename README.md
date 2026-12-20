@@ -1,0 +1,26 @@
+# 파크레스트 해남 (PARKREST HAENAM) — 단독 분양 홈페이지
+
+일레븐건설 `파크레스트 해남` 단독 분양 홍보 홈페이지입니다. 정적 사이트(GitHub Pages)로 배포됩니다.
+
+- 라이브 도메인: https://parkresthaenam.co.kr/ (GitHub Pages custom domain, `CNAME`)
+- 저장소: https://github.com/manwoo0731-dot/parkrest-haenam
+- 구성: `index.html` · `style.css` · `images/` · `robots.txt` · `sitemap.xml` · `CNAME` · `favicon.svg`
+- 모든 내부 자산 경로는 상대경로(`./images/...`, `./style.css`)입니다.
+
+## 문의·상담 폼 (전용 Google Apps Script)
+
+- 시트: `파크레스트 해남 관심고객` — https://docs.google.com/spreadsheets/d/1O0FVYIWTEZVkvkRx8y_nqTOqrJdYwf6oBgb2bblt4mo/edit
+  - 헤더: `접수일시 | 성함 | 연락처 | 유입경로 | 확인상태` (확인상태 드롭다운: 미확인/확인/상담완료/계약)
+- Apps Script 프로젝트: `파크레스트 해남 관심고객 웹앱` (시트에 바인딩, 배포 버전 1)
+  - 웹 앱 URL: https://script.google.com/macros/s/AKfycbwpIqQYeTp5A4U2qoyJhvcPTjcel1_aszDUyrj6fPkePdU4KBp297iOFt18SNPmEIF5/exec
+  - `doPost`: 접수일시·성함·연락처·유입경로·확인상태 기록 + `manwoo05@naver.com`으로 `[파크레스트 해남] 새 관심고객 접수` 알림 메일 즉시 발송
+  - `doGet`: 상태 확인용 JSON
+  - `setupSheet()`: 헤더·서식·드롭다운 초기 세팅
+- 폼 유입경로: `sessionStorage` 기반 최초 외부 `document.referrer` 호스트 + `utm_source / utm_medium / utm_campaign` → `source` 필드
+  (`파크레스트 해남 홈페이지 | 유입: {도메인 또는 직접방문} (utm: ...)`)
+- 소스 백업: 워크스페이스 `parkrest-haenam-apps-script/Code.gs`
+
+## 폰트
+
+- KoPubWorld Dotum 웹폰트 CDN: `https://cdn.jsdelivr.net/npm/font-kopubworld@1.0.3/css/dotum.min.css` (weight 300 / 400 / 700)
+- 글자 선명도: `-webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility`
