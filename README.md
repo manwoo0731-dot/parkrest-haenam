@@ -4,8 +4,20 @@
 
 - 라이브 도메인: https://parkresthaenam.co.kr/ (GitHub Pages custom domain, `CNAME`)
 - 저장소: https://github.com/manwoo0731-dot/parkrest-haenam
-- 구성: `index.html` · `style.css` · `images/` · `robots.txt` · `sitemap.xml` · `CNAME` · `favicon.svg`
-- 모든 내부 자산 경로는 상대경로(`./images/...`, `./style.css`)입니다.
+- 구성: `index.html` · `style.css` · `images/` · `guide/` (질문형 분양 가이드 5편 + 목록) · `robots.txt` · `sitemap.xml` · `llms.txt` · `CNAME` · `favicon.svg`
+- 모든 내부 자산 경로는 상대경로(`./images/...`, `./style.css`, 가이드 페이지는 `../../images/...`)입니다.
+
+## 분양 가이드 (`/guide/`)
+
+실제 검색어(해남 파크레스트 분양가격·가격·입주일·모델하우스·3차 등) 기반 질문형 하위 페이지입니다.
+
+- 목록: `https://parkresthaenam.co.kr/guide/` (`guide/index.html`)
+- `guide/price/` — 해남 파크레스트 해남 분양가격·층별 공급금액
+- `guide/plan/` — 63·84A·84B 평면 비교
+- `guide/payment/` — 계약금·중도금·잔금 납부 조건
+- `guide/model-house/` — 모델하우스 위치·방문 예약
+- `guide/parkrest-3rd/` — 해남 파크레스트 3차·입주일·입지·교통 총정리
+- 공통: `guide/guide.css`, 상단 헤더·푸터, 하단 관심고객 폼(유입경로 자동 추적 `가이드 · {제목} | 유입: ...`), `Article` + `FAQPage` + `BreadcrumbList` JSON-LD
 
 ## 문의·상담 폼 (전용 Google Apps Script)
 

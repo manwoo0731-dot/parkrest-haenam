@@ -283,6 +283,9 @@ img{display:block;max-width:100%;height:auto}
 .sup-pay span{display:block;font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
 .sup-note{margin-top:22px}
 .sup-scroll-hint{display:none;margin:0 0 8px;font-size:11.5px;color:var(--gold-d)}
+.sup-guide{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:28px;padding:18px 22px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:2px;box-shadow:0 12px 30px rgba(8,26,55,.05)}
+.sup-guide p{flex:1;min-width:220px;font-size:13.5px;line-height:1.8;color:var(--ink-2)}
+.sup-guide p strong{display:block;margin-bottom:2px;font-family:var(--f-kr);font-size:15.5px;color:var(--g-800)}
 
 /* ---------- Way / Contact ---------- */
 .way{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:52px;align-items:center}
@@ -313,6 +316,8 @@ img{display:block;max-width:100%;height:auto}
 
 /* ---------- Apply ---------- */
 .apply{background:linear-gradient(180deg,var(--g-950) 0%,var(--g-900) 100%);color:var(--ivory)}
+.apply .sec-title{color:var(--ivory)}
+.apply .eyebrow{color:var(--gold)}
 .apply__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:60px;align-items:start}
 .apply__desc{margin-top:18px;font-size:15px;line-height:1.9;color:rgba(246,242,238,.74);font-weight:300}
 .contact-info{margin-top:30px;border-top:1px solid rgba(255,255,255,.22)}
@@ -365,6 +370,10 @@ img{display:block;max-width:100%;height:auto}
 .ft__ops strong{color:var(--ivory);font-weight:700}
 .ft__ops a{color:var(--gold-l)}
 .ft__legal{margin-top:14px;font-size:11.5px;line-height:1.8;color:rgba(246,242,238,.42)}
+.ft__guide{margin-top:12px;font-size:12.5px;line-height:1.95;color:rgba(246,242,238,.74)}
+.ft__guide strong{color:var(--gold-l);font-weight:700;margin-right:6px}
+.ft__guide a{color:rgba(246,242,238,.82);text-decoration:underline;text-decoration-color:rgba(226,196,173,.45);text-underline-offset:3px}
+.ft__guide a:hover{color:var(--gold-l)}
 
 /* ---------- Floating bar ---------- */
 .float{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:110;display:flex;align-items:stretch;width:min(680px,calc(100% - 24px));height:58px;background:rgba(8,26,55,.96);color:#fff;border:1px solid rgba(226,196,173,.55);box-shadow:0 16px 44px rgba(0,0,0,.4);overflow:hidden;border-radius:2px;backdrop-filter:blur(8px)}
