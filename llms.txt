@@ -19,7 +19,7 @@
 ## 분양 가이드 (질문형 하위 페이지)
 
 - [분양 가이드 전체](https://parkresthaenam.co.kr/guide/): 분양가·평면·납부 조건·모델하우스·3차 입주일을 주제별로 정리한 가이드 목록
-- [해남 파크레스트 해남 분양가격·층별 공급금액](https://parkresthaenam.co.kr/guide/price/): 63㎡·84A㎡·84B㎡ 타입별·층별 공급금액, 공급면적 기준 평당가, 납부 조건 요약
+- [파크레스트 해남 분양가격·층별 공급금액](https://parkresthaenam.co.kr/guide/price/): 63㎡·84A㎡·84B㎡ 타입별·층별 공급금액, 공급면적 기준 평당가, 납부 조건 요약
 - [63·84A·84B 평면 비교](https://parkresthaenam.co.kr/guide/plan/): 전용·공급·계약면적, 세대수, 평면도, 84A·84B 차이와 타입 선택 기준
 - [계약금·중도금·잔금 납부 조건](https://parkresthaenam.co.kr/guide/payment/): 계약금 10%·중도금 60%(6회 분납)·잔금 30%, 타입별 금액 예시, 중도금 대출·잔금 준비 사항
 - [모델하우스 위치·방문 예약](https://parkresthaenam.co.kr/guide/model-house/): 모델하우스 주소(해남읍 구교리 376-1번지), 내비게이션 검색어, 방문 예약 방법

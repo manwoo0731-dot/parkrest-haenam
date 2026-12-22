@@ -12,7 +12,7 @@
 실제 검색어(해남 파크레스트 분양가격·가격·입주일·모델하우스·3차 등) 기반 질문형 하위 페이지입니다.
 
 - 목록: `https://parkresthaenam.co.kr/guide/` (`guide/index.html`)
-- `guide/price/` — 해남 파크레스트 해남 분양가격·층별 공급금액
+- `guide/price/` — 파크레스트 해남 분양가격·층별 공급금액
 - `guide/plan/` — 63·84A·84B 평면 비교
 - `guide/payment/` — 계약금·중도금·잔금 납부 조건
 - `guide/model-house/` — 모델하우스 위치·방문 예약
