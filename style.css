@@ -125,7 +125,7 @@ img{display:block;max-width:100%;height:auto}
 .hero__desc{display:inline-block;margin:22px auto 0;max-width:720px;font-size:clamp(15px,1.25vw,17px);line-height:1.95;color:#fff;font-weight:400;text-shadow:0 1px 12px rgba(0,0,0,.65),0 0 2px rgba(0,0,0,.55);padding:12px 24px;background:linear-gradient(90deg,rgba(5,16,36,0) 0%,rgba(5,16,36,.58) 14%,rgba(5,16,36,.58) 86%,rgba(5,16,36,0) 100%);border-radius:2px}
 .hero__desc strong{color:var(--gold-l);font-weight:700}
 .hero__cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
-.hero__scroll{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--f-en);font-size:10px;letter-spacing:.36em;color:rgba(255,255,255,.68)}
+.hero__scroll{position:absolute;left:50%;bottom:104px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--f-en);font-size:10px;letter-spacing:.36em;color:rgba(255,255,255,.68)}
 .hero__scroll::after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.5);animation:scrollLine 2.2s ease-in-out infinite}
 @keyframes scrollLine{0%,100%{transform:scaleY(.55);transform-origin:top;opacity:.4}50%{transform:scaleY(1);transform-origin:top;opacity:1}}
 
@@ -362,7 +362,7 @@ img{display:block;max-width:100%;height:auto}
 .success__note a{color:var(--g-800);font-weight:700}
 
 /* ---------- Footer ---------- */
-.ft{background:var(--g-950);color:rgba(246,242,238,.68);padding:54px 0 128px;border-top:1px solid rgba(255,255,255,.1);text-align:center}
+.ft{background:var(--g-950);color:rgba(246,242,238,.68);padding:54px 0 136px;border-top:1px solid rgba(255,255,255,.1);text-align:center}
 .ft__logo{height:74px;width:auto;margin:0 auto 22px}
 .ft__line{font-size:12.5px;line-height:1.9}
 .ft__line strong{color:var(--gold-l);font-weight:400}
@@ -375,14 +375,14 @@ img{display:block;max-width:100%;height:auto}
 .ft__guide a{color:rgba(246,242,238,.82);text-decoration:underline;text-decoration-color:rgba(226,196,173,.45);text-underline-offset:3px}
 .ft__guide a:hover{color:var(--gold-l)}
 
-/* ---------- Floating bar ---------- */
-.float{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:110;display:flex;align-items:stretch;gap:10px;width:min(680px,calc(100% - 24px));padding:10px 12px;background:rgba(8,26,55,.96);color:#fff;border:1px solid rgba(226,196,173,.55);box-shadow:0 16px 44px rgba(0,0,0,.4);overflow:hidden;border-radius:6px;backdrop-filter:blur(8px)}
-.float__tel{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;padding:6px 20px 6px 14px;white-space:nowrap}
-.float__tel span{font-size:11px;letter-spacing:.06em;color:rgba(246,242,238,.66)}
-.float__tel strong{font-family:var(--f-en);font-size:22px;font-weight:700;line-height:1.25;letter-spacing:.02em;color:var(--gold-l)}
-.float__cta{flex:0 0 auto;display:flex;align-items:center;justify-content:center;height:52px;padding:0 28px;background:var(--gold);color:var(--g-950);font-size:15.5px;font-weight:700;letter-spacing:.02em;white-space:nowrap;border-radius:4px}
-.float__cta:hover{background:var(--gold-l)}
-.float__close{flex:0 0 36px;align-self:center;width:36px;height:36px;border:0;background:transparent;color:rgba(246,242,238,.6);font-size:22px;line-height:1;cursor:pointer;padding:0}
+/* ---------- Floating bar (full-width high-contrast) ---------- */
+.float{position:fixed;left:0;right:0;bottom:0;z-index:120;display:flex;align-items:center;justify-content:center;gap:28px;width:100%;max-width:none;height:auto;transform:none;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(7,20,38,.98);color:#fff;border:0;border-top:3px solid var(--gold);border-radius:0;box-shadow:0 -10px 30px rgba(0,0,0,.45);backdrop-filter:blur(8px)}
+.float__tel{flex:0 1 auto;display:flex;flex-direction:row;align-items:baseline;gap:10px;padding:0;white-space:nowrap;color:#fff}
+.float__tel span{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--gold-l)}
+.float__tel strong{font-family:var(--f-en);font-size:28px;font-weight:800;line-height:1.1;letter-spacing:.01em;color:#fff}
+.float__cta{flex:0 0 auto;display:flex;align-items:center;justify-content:center;min-width:280px;height:56px;padding:0 34px;background:#f0c9a4;color:var(--g-950);font-size:18px;font-weight:800;letter-spacing:.01em;white-space:nowrap;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.float__cta:hover{background:#f7dcc0}
+.float__close{flex:0 0 auto;width:36px;height:36px;padding:0;border:0;background:transparent;color:rgba(255,255,255,.72);font-size:22px;line-height:1;cursor:pointer}
 .float__close:hover{color:#fff}
 
 /* ---------- Responsive ---------- */
@@ -421,7 +421,7 @@ img{display:block;max-width:100%;height:auto}
   .hero__rule{height:38px;margin:20px auto 18px}
   .hero__cta{gap:8px}
   .hero__cta .btn{height:48px;padding:0 18px;font-size:13px;flex:1 1 auto}
-  .hero__scroll{bottom:22px}
+  .hero__scroll{bottom:100px}
   .facts ul{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 20px}
   .facts li{padding:22px 10px 20px}
   .facts li:nth-child(3){border-left:0}
@@ -442,14 +442,14 @@ img{display:block;max-width:100%;height:auto}
   .apply-card{padding:28px 20px 24px}
   .contact-info li{grid-template-columns:76px 1fr}
   .contact-tel{font-size:42px}
-  .ft{padding:44px 0 124px}
+  .ft{padding:44px 0 128px}
   .ft__logo{height:60px}
-  .float{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));transform:none;width:auto;max-width:none;justify-content:space-between;gap:8px;padding:9px 10px;border-radius:6px}
-  .float__tel{flex:0 0 auto;flex-direction:column;gap:0;line-height:1.25;padding:4px 8px}
-  .float__tel span{display:block;font-size:10.5px;letter-spacing:.08em}
-  .float__tel strong{font-size:18px}
-  .float__cta{flex:1 1 auto;justify-content:center;height:48px;padding:0 14px;font-size:15px}
-  .float__close{flex:0 0 auto;width:32px;height:32px;font-size:20px}
+  .float{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));gap:10px;justify-content:space-between}
+  .float__tel{flex:0 0 auto;flex-direction:column;align-items:flex-start;gap:1px}
+  .float__tel span{display:block;font-size:11px;letter-spacing:.06em}
+  .float__tel strong{font-size:19px;font-weight:800}
+  .float__cta{flex:1 1 auto;min-width:0;height:54px;padding:0 14px;font-size:16.5px;font-weight:800}
+  .float__close{flex:0 0 auto;width:30px;height:30px;font-size:20px}
   .info-table th{width:86px;font-size:13px}
   .info-table td{font-size:13px}
 }
